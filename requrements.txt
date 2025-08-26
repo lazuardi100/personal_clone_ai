@@ -3,3 +3,6 @@ openai
 python-dotenv
 packaging
 sqlalchemy
+pymongo[srv]
+pypdf
+pydantic

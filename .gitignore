@@ -1,2 +1,4 @@
 data.db
-.env
+.*
+!.python-version
+__pycache__
